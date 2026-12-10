@@ -1,0 +1,11 @@
+{
+  "title": "Ifat.dev",
+  "description": "A modern personal portfolio showcasing Ifat’s experience, projects, skills, and professional background to help visitors explore his work and connect with him.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
