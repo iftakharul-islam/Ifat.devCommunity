@@ -161,7 +161,7 @@ export default function App() {
                     <h3 className="max-w-xs text-3xl font-semibold leading-tight tracking-[-0.045em] sm:text-4xl">{capability.title}</h3>
                     <p className="mt-5 max-w-sm leading-relaxed text-black/55">{capability.description}</p>
                     <div className="mt-8 flex flex-wrap gap-2">
-                      {capability.tags.map((tag) => <span key={tag} class="rounded-full border border-black/15 px-3 py-1.5 text-xs font-medium text-black/60">{tag}</span>) }
+                      {capability.tags.map((tag) => <span key={tag} className="rounded-full border border-black/15 px-3 py-1.5 text-xs font-medium text-black/60">{tag}</span>) }
                     </div>
                   </div>
                 </article>
@@ -202,7 +202,7 @@ export default function App() {
             <div className="flex flex-col gap-10 border-b border-white/15 pb-20 md:flex-row md:items-end md:justify-between">
               <div>
                 <p className="section-label text-white/40">Let’s work together</p>
-                <h2 className="mt-6 max-w-4xl text-[clamp(3.5rem,9vw,8.8rem)] font-semibold leading-[0.83] tracking-[-0.085em]">Have an idea? <span class="block font-serif font-normal italic text-[#d8ff52]">Let’s talk.</span></h2>
+                <h2 className="mt-6 max-w-4xl text-[clamp(3.5rem,9vw,8.8rem)] font-semibold leading-[0.83] tracking-[-0.085em]">Have an idea? <span className="block font-serif font-normal italic text-[#d8ff52]">Let’s talk.</span></h2>
               </div>
               <a href={linkedInUrl} target="_blank" rel="noreferrer" className="group grid h-28 w-28 shrink-0 place-items-center rounded-full bg-[#d8ff52] text-[#151713] transition hover:rotate-6 hover:scale-105 sm:h-36 sm:w-36" aria-label="Connect with Iftakharul Islam on LinkedIn">
                 <ArrowIcon diagonal /><span className="-mt-8 text-xs font-bold uppercase tracking-[0.12em]">Connect</span>
